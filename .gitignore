@@ -1,0 +1,19 @@
+# Local environment and credentials
+.env
+.env.local
+config/database.local.php
+
+# Temporary files
+test_connection.php
+*.log
+
+# User uploaded files
+uploads/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
